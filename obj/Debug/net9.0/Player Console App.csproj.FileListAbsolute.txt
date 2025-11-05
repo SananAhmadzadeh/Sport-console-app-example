@@ -1,0 +1,14 @@
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\bin\Debug\net9.0\Player Console App.exe
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\bin\Debug\net9.0\Player Console App.deps.json
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\bin\Debug\net9.0\Player Console App.runtimeconfig.json
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\bin\Debug\net9.0\Player Console App.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\bin\Debug\net9.0\Player Console App.pdb
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\Player Console App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\Player Console App.AssemblyInfoInputs.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\Player Console App.AssemblyInfo.cs
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\Player Console App.csproj.CoreCompileInputs.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\Player Console App.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\refint\Player Console App.dll
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\Player Console App.pdb
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\Player Console App.genruntimeconfig.cache
+C:\Users\geniu\Desktop\VS 2022 - C# Tasks\Player Console App\obj\Debug\net9.0\ref\Player Console App.dll
